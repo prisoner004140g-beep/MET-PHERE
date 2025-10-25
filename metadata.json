@@ -1,0 +1,7 @@
+{
+  "name": "MET∀ §PHERE",
+  "description": "A multi-dimensional command center for navigating the interconnected spheres of your life. Track finances, map relationships, catalog knowledge, and record thoughts, all unified by a powerful, context-aware AI that understands the layers of your world.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
